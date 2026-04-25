@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Junior - R&D DevOps AI</title>
+  
+  <!-- External Libraries -->
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  
+  <!-- Local CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1><i class="fa-solid fa-server"></i> Gemini API Chatbot</h1>
+      <p>Senior R&D System Administration & DevOps Assistant</p>
+    </div>
+    
+    <div id="chat-box" class="chat-box">
+      <!-- Initial bot message -->
+      <div class="message-wrapper bot">
+        <div class="message bot">
+          Halo, saya Chatbot menggunakan Gemini API. Sistem dan environment apa yang sedang Anda rancang hari ini? Saya siap membantu terkait Linux, Kubernetes, Docker, CI/CD, maupun Cloud Architecture.
+        </div>
+      </div>
+    </div>
+    
+    <div class="typing-indicator" id="typing-indicator">Chatbot is analyzing...</div>
+
+    <form id="chat-form" class="input-area">
+      <button type="button" id="clear-chat" title="Clear History">
+        <i class="fa-solid fa-trash-can"></i>
+      </button>
+      
+      <textarea 
+        id="user-input" 
+        rows="1" 
+        placeholder="Ketik pesan Anda... (Shift+Enter untuk baris baru)" 
+        required></textarea>
+      
+      <button type="submit" id="send-btn">
+        <i class="fa-solid fa-paper-plane"></i> Send
+      </button>
+    </form>
+  </div>
+
+  <!-- Local JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
